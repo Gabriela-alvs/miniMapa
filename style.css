@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Times New Roman', Times, serif;
+}
+
+body{
+    background:
+        linear-gradient(rgba(163, 13, 108, 0.4), rgba(238, 96, 179, 0.4)),
+        url("mapa.webp");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #333;
+}
+
+h1{
+    margin-bottom: 20px;
+    color: white;
+    text-shadow: 2px 2px 5px rgba(0,0,0,.3);
+}
+
+#gps{
+    background: white;
+    padding: 20px;
+    width: 350px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,.2);
+    margin-bottom: 20px;
+}
+
+#gps p{
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+#gps span{
+    color: #0077ff;
+    font-weight: bold;
+}
+
+#ultima{
+    background: rgba(255,255,255,.8);
+    padding: 12px;
+    border-radius: 10px;
+    width: 350px;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 15px;
+}
+
+#papel{
+    width: 80px;
+    height: 80px;
+    background: white;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    cursor: grab;
+    box-shadow: 0 8px 15px rgba(0,0,0,.2);
+    transition: .3s;
+    user-select: none;
+}
+
+#papel:hover{
+    transform: scale(1.1) rotate(-5deg);
+}
+
+#papel:active{
+    cursor: grabbing;
+}
+
+#lixeira{
+    width: 120px;
+    height: 120px;
+    margin-top: 35px;
+    border: 3px dashed white;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 60px;
+    transition: .3s;
+}
+
+#lixeira:hover{
+    background: rgba(255,255,255,.2);
+    transform: scale(1.05);
+}
